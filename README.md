@@ -1,60 +1,71 @@
-# Hi, I'm Davi Amaral.
+# Hi, I'm Davi Amaral!
 
-Software Engineering student at **UNIPÊ**, based in João Pessoa, Brazil, with a technical background in Systems Development.
+**Software Engineering Student | Aspiring Full-Stack Developer | JavaScript & TypeScript**
 
-I'm focused on **backend development** and currently building stronger foundations in Java, Node.js, APIs, databases and software engineering.
+I'm a Software Engineering student at **UNIPÊ**, based in João Pessoa, Brazil, with a technical background in Systems Development.
 
-## About me
+I'm currently focusing on **Full-Stack Development**, strengthening my JavaScript and TypeScript skills while building practical applications and exploring modern web technologies.
 
-- 🎓 Software Engineering student at UNIPÊ
-- 💻 Technical degree in Systems Development
-- ⚙️ Focused on backend engineering and software architecture
-- 🧠 Interested in APIs, data modeling, object-oriented programming and well-structured systems
-- 🌎 Portuguese native · English C1 · Basic Spanish
-- 🚀 Looking for Software Engineering / Backend internship opportunities
+I enjoy understanding how software works behind the scenes, solving problems, and developing projects that challenge me to become a better engineer.
 
-## Tech
+## About Me
 
-**Backend**
+- Studying Software Engineering at UNIPÊ.
+- Technical background in Systems Development.
+- Focused on JavaScript, TypeScript, and Full-Stack Development.
+- Interested in software architecture, APIs, databases, and clean code.
+- Exploring artificial intelligence and automation.
+- Open to internship opportunities in Software Engineering and Web Development.
 
-`Java` · `Node.js` · `JavaScript` · `TypeScript` · `HTTP` · `REST APIs`
+## Tech Stack
 
-**Databases**
+**Languages & Web Fundamentals**
 
-`PostgreSQL` · `MySQL` · `SQL` · `Data Modeling`
+JavaScript · TypeScript · HTML5 · CSS3 · SQL
 
-**Tools**
+**Backend & Databases**
 
-`Git` · `Docker` · `Linux`
+Node.js · REST APIs · PostgreSQL · MySQL · SQLite
+
+**Development Tools**
+
+Git · GitHub · Docker · Linux
 
 **Software Engineering**
 
-`OOP` · `Domain Modeling` · `API Design` · `Software Architecture Fundamentals`
+Object-Oriented Programming · API Design · Data Modeling · Automated Testing
 
-## Featured work
+## Featured Projects
 
 ### [Node HTTP Users API](https://github.com/davi-amaraldev/node-http-users-api)
 
-REST-style users API built with Node.js native `node:http`, without relying on a web framework.
+A REST-style API built using Node.js native HTTP capabilities, featuring data persistence, automated tests, Docker containerization, and cloud deployment.
 
-- CRUD operations
-- Manual routing and request handling
-- JSON parsing and validation
-- Automated tests
-- Focus on HTTP and backend fundamentals
+### [StudyQuest](https://github.com/davi-amaraldev/study-quest)
 
-### [Java Backend 90d](https://github.com/davi-amaraldev/java-backend-90d)
+A gamified study tracker built with Vanilla JavaScript, featuring object-oriented design, modular architecture, and local data persistence.
 
-A progressive Java backend learning repository focused on strengthening core Java and software engineering fundamentals.
+### [Focus Timer](https://github.com/davi-amaraldev/timer-minimal-focus)
 
-> This repository is part of my ongoing backend learning journey and evolves as I deepen my Java knowledge.
+A minimalist productivity timer focused on modular JavaScript, DOM manipulation, and separation of responsibilities.
 
-## Portfolio
+### [Simple Finance Tracker](https://github.com/davi-amaraldev/simple-finance-tracker)
 
-You can see my projects, technical case studies and more about my work at:
+A personal finance application for tracking income, expenses, and balances using JavaScript and browser storage.
 
-### [daviamaral.dev](https://www.daviamaral.dev)
+## Currently Learning & Exploring
 
-## Connect
+- Advanced JavaScript and TypeScript
+- Frontend and backend development
+- Modern web application architecture
+- Databases and API integration
+- Software engineering best practices
+- AI-powered applications
 
-[LinkedIn](https://www.linkedin.com/in/davi-amaraldev/) · [Portfolio](https://www.daviamaral.dev) · [Email](mailto:davihd.amaral@gmail.com)
+## Let's Connect
+
+- [Portfolio](https://www.daviamaral.dev)
+- [LinkedIn](https://www.linkedin.com/in/davi-amaraldev/)
+- [Email](mailto:davihd.amaral@gmail.com)
+
+*Always learning, building, and improving.*
