@@ -1,71 +1,32 @@
-# Hi, I'm Davi Amaral!
+# Hi, I'm Davi Amaral.
 
-**Software Engineering Student | Aspiring Full-Stack Developer | JavaScript & TypeScript**
+**Software Engineering student · Backend development · Go**
 
-I'm a Software Engineering student at **UNIPÊ**, based in João Pessoa, Brazil, with a technical background in Systems Development.
+I'm a Software Engineering student at UNIPÊ with a technical background in Systems Development. I'm currently deepening my understanding of programming and backend engineering through Go, building on my previous experience with JavaScript and TypeScript.
 
-I'm currently focusing on **Full-Stack Development**, strengthening my JavaScript and TypeScript skills while building practical applications and exploring modern web technologies.
+My goal is to build reliable, maintainable software and develop the technical foundations to solve problems independently.
 
-I enjoy understanding how software works behind the scenes, solving problems, and developing projects that challenge me to become a better engineer.
+## Current focus
 
-## About Me
+- Go fundamentals, data structures, interfaces and concurrency
+- HTTP services, relational databases and API design
+- Automated testing, debugging and software quality
+- Linux, containers and software delivery
 
-- Studying Software Engineering at UNIPÊ.
-- Technical background in Systems Development.
-- Focused on JavaScript, TypeScript, and Full-Stack Development.
-- Interested in software architecture, APIs, databases, and clean code.
-- Exploring artificial intelligence and automation.
-- Open to internship opportunities in Software Engineering and Web Development.
+## Selected projects
 
-## Tech Stack
+| Project | Description |
+| --- | --- |
+| [Go Studies](https://github.com/davi-amaraldev/golang-studies) | My ongoing Go learning exercises. |
+| [Maré Viva](https://github.com/davi-amaraldev/mare-viva) | Academic marine conservation platform with a Go API, SQLite and React. |
+| [Node HTTP Users API](https://github.com/davi-amaraldev/node-http-users-api) | REST API built with native Node.js HTTP, SQLite, automated tests and Docker. |
 
-**Languages & Web Fundamentals**
+## Technical background
 
-JavaScript · TypeScript · HTML5 · CSS3 · SQL
+Go (currently studying) · JavaScript · TypeScript · SQL · Node.js · PostgreSQL · SQLite · Git · Docker · Linux
 
-**Backend & Databases**
+## Connect
 
-Node.js · REST APIs · PostgreSQL · MySQL · SQLite
+[Portfolio](https://www.daviamaral.dev) · [LinkedIn](https://www.linkedin.com/in/davi-amaraldev/) · [Email](mailto:davihd.amaral@gmail.com)
 
-**Development Tools**
-
-Git · GitHub · Docker · Linux
-
-**Software Engineering**
-
-Object-Oriented Programming · API Design · Data Modeling · Automated Testing
-
-## Featured Projects
-
-### [Node HTTP Users API](https://github.com/davi-amaraldev/node-http-users-api)
-
-A REST-style API built using Node.js native HTTP capabilities, featuring data persistence, automated tests, Docker containerization, and cloud deployment.
-
-### [StudyQuest](https://github.com/davi-amaraldev/study-quest)
-
-A gamified study tracker built with Vanilla JavaScript, featuring object-oriented design, modular architecture, and local data persistence.
-
-### [Focus Timer](https://github.com/davi-amaraldev/timer-minimal-focus)
-
-A minimalist productivity timer focused on modular JavaScript, DOM manipulation, and separation of responsibilities.
-
-### [Simple Finance Tracker](https://github.com/davi-amaraldev/simple-finance-tracker)
-
-A personal finance application for tracking income, expenses, and balances using JavaScript and browser storage.
-
-## Currently Learning & Exploring
-
-- Advanced JavaScript and TypeScript
-- Frontend and backend development
-- Modern web application architecture
-- Databases and API integration
-- Software engineering best practices
-- AI-powered applications
-
-## Let's Connect
-
-- [Portfolio](https://www.daviamaral.dev)
-- [LinkedIn](https://www.linkedin.com/in/davi-amaraldev/)
-- [Email](mailto:davihd.amaral@gmail.com)
-
-*Always learning, building, and improving.*
+Open to software engineering and backend development internship opportunities.
